@@ -1,0 +1,78 @@
+header {
+  min-height: 10vh;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  font-family: sans-serif;
+}
+
+/* first link box editing  */
+.firstnav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+.home-link:hover {
+  color: rgb(200, 203, 206);
+}
+
+.divider {
+  color: white;
+  font-size: 30px;
+  font-weight: 200;
+}
+
+.help-center {
+  color: white;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.help-center:hover {
+  text-decoration: underline;
+}
+
+
+/* second box editing */
+.secondnav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search-button {
+  padding: 0.8rem 1.3rem;
+  font-size: 1.4rem;
+  border-radius: 0.6rem;
+  border: none;
+  offset: blue;
+}
+
+.submit-button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1.4rem;
+  background-color: black;
+  color: white;
+  border: none;
+  border: 1px solid white;
+  border-radius: 0.6rem;
+}
+
+.signin-button {
+  padding: 0.8rem 2rem;
+  background: #4c5fd5;
+  font-size: 1.4rem;
+  color: white;
+  text-decoration: none;
+  border-radius: 0.6rem;
+}
+
+.signin-button:hover {
+  background-color: white;
+  color: black;
+}
